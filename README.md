@@ -97,13 +97,13 @@ Users can:
 **Step 1:** Clone the repository.
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Gadimudi30/Car-Price-Prediction-System.git
 ```
 
 **Step 2:** Navigate to the project folder.
 
 ```bash
-cd Car_Price_Prediction_System
+cd Car-Price-Prediction-System
 ```
 
 **Step 3:** Install the required libraries.
