@@ -85,7 +85,6 @@ The Decision Tree Regressor achieved an R² Score of approximately **0.9718**.
 A web application was developed using Streamlit.
 
 Users can:
-
 - Select the car manufacturer.
 - Choose the car model.
 - Select manufacturing year and engine specifications.
@@ -98,13 +97,13 @@ Users can:
 **Step 1:** Clone the repository.
 
 ```bash
-git clone https://github.com/Gadimudi30/Car-Price-Prediction-System.git
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
 **Step 2:** Navigate to the project folder.
 
 ```bash
-cd Car-Price-Prediction-System
+cd Car_Price_Prediction_System
 ```
 
 **Step 3:** Install the required libraries.
